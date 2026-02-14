@@ -1,0 +1,162 @@
+:root {
+  --bg: #f6f8fb;
+  --text: #1f2937;
+  --primary: #0b57d0;
+  --card: #ffffff;
+  --line: #d6dde8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.hero {
+  background: linear-gradient(120deg, #061b4f, #123a9c);
+  color: #fff;
+  padding-bottom: 4rem;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+}
+
+.logo {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-links a {
+  color: #dbe8ff;
+  text-decoration: none;
+}
+
+.hero-content {
+  padding-top: 4rem;
+}
+
+.hero-content h1 {
+  margin-bottom: 0.3rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  background: #fff;
+  color: #0b57d0;
+  padding: 0.6rem 1rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.card,
+.ad-slot {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.ad-slot {
+  text-align: center;
+  border-style: dashed;
+}
+
+form {
+  display: grid;
+  gap: 0.8rem;
+}
+
+input,
+select,
+button {
+  width: 100%;
+  margin-top: 0.3rem;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #c7d2e5;
+  font-size: 1rem;
+}
+
+button {
+  background: var(--primary);
+  color: #fff;
+  border: 0;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border-bottom: 1px solid #e4e9f2;
+  text-align: left;
+  padding: 0.6rem 0.3rem;
+}
+
+.result {
+  font-weight: 700;
+  color: #0f3f9e;
+}
+
+.note {
+  font-size: 0.95rem;
+  color: #4b5563;
+}
+
+footer {
+  margin-top: 1.5rem;
+  border-top: 1px solid var(--line);
+  background: #fff;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 1rem;
+}
+
+.footer-inner a {
+  margin-left: 0.8rem;
+}
+
+@media (max-width: 760px) {
+  .nav,
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+  }
+}
