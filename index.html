@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>삼성전자 배당금 조회 | 분기·연간 배당 계산기</title>
+    <meta
+      name="description"
+      content="삼성전자 배당금(보통주) 과거 내역과 분기별 예상 수령액을 한 번에 확인하세요. 주식 수 입력으로 배당금을 간단 계산할 수 있습니다."
+    />
+    <meta
+      name="keywords"
+      content="삼성전자 배당금, 삼성전자 배당 조회, 삼성전자 배당 계산기, 배당금 계산"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <a class="logo" href="/">삼성전자 배당금 조회</a>
+        <div class="nav-links">
+          <a href="#calculator">배당 계산기</a>
+          <a href="#history">과거 배당</a>
+          <a href="/about.html">사이트 소개</a>
+          <a href="/contact.html">문의</a>
+        </div>
+      </nav>
+      <div class="container hero-content">
+        <h1>삼성전자 배당금 조회 & 예상 수령액 계산</h1>
+        <p>
+          분기별 배당 단가를 기준으로 보유 주식 수에 따른 예상 배당금을 빠르게 계산해보세요.
+        </p>
+        <a class="btn" href="#calculator">지금 계산하기</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="ad-slot" aria-label="광고 영역">
+        <p>AdSense 광고 영역 (헤더 하단)</p>
+        <small>
+          실제 운영 시 Google AdSense 스크립트/광고 단위를 삽입하세요.
+        </small>
+      </section>
+
+      <section id="calculator" class="card">
+        <h2>배당금 계산기</h2>
+        <form id="dividend-form">
+          <label>
+            보유 주식 수
+            <input id="shares" type="number" min="1" value="100" required />
+          </label>
+          <label>
+            기준 분기
+            <select id="quarter"></select>
+          </label>
+          <button type="submit">예상 배당금 계산</button>
+        </form>
+        <p id="result" class="result">보유 주식 수를 입력하고 계산해보세요.</p>
+      </section>
+
+      <section id="history" class="card">
+        <h2>삼성전자 보통주 과거 분기 배당(예시 데이터)</h2>
+        <p class="note">
+          아래 값은 사이트 기능 시연을 위한 예시 데이터입니다. 투자 판단 전 반드시
+          전자공시/공식 IR 자료를 확인하세요.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>연도-분기</th>
+              <th>주당 배당금(원)</th>
+            </tr>
+          </thead>
+          <tbody id="history-table"></tbody>
+        </table>
+      </section>
+
+      <section class="card seo-block">
+        <h2>에드센스 승인에 유리한 운영 체크리스트</h2>
+        <ul>
+          <li>개인정보처리방침·문의·사이트 소개 페이지를 반드시 노출</li>
+          <li>자동 수집/복제 콘텐츠 대신 해설형 고유 콘텐츠 꾸준히 발행</li>
+          <li>모바일 가독성, 빠른 로딩, 명확한 내비게이션 유지</li>
+          <li>과도한 광고 밀도·팝업 지양</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> samsung-dividend.kr (샘플)</p>
+        <div>
+          <a href="/privacy.html">개인정보처리방침</a>
+          <a href="/about.html">사이트 소개</a>
+          <a href="/contact.html">문의</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
